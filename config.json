@@ -1,0 +1,14 @@
+{
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".bmp", ".ico"],
+    "Documents": [".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".txt", ".csv", ".md"],
+    "Videos": [".mp4", ".mkv", ".avi", ".mov", ".wmv", ".webm"],
+    "Audio": [".mp3", ".wav", ".aac", ".flac", ".ogg", ".m4a"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "Code_and_Dev": [".py", ".js", ".ts", ".html", ".css", ".json", ".c", ".cpp", ".java", ".sql", ".sh"],
+    "Executables_and_Installers": [".exe", ".msi", ".apk", ".dmg", ".deb", ".iso"]
+  },
+  "ignore_extensions": [".tmp", ".crdownload", ".part", ".ds_store"],
+  "other_folder": "Others",
+  "duplicates_folder": "Duplicates"
+}
